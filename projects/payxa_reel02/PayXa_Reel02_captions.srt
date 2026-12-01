@@ -1,0 +1,363 @@
+1
+00:00:00,000 --> 00:00:01,010
+Mee first website
+
+2
+00:00:01,010 --> 00:00:02,130
+build chesara?
+
+3
+00:00:02,130 --> 00:00:03,190
+Kaani payment gateway
+
+4
+00:00:03,190 --> 00:00:04,270
+integrate cheyyadaniki
+
+5
+00:00:04,270 --> 00:00:05,660
+struggle avuthunnara?
+
+6
+00:00:05,660 --> 00:00:06,560
+KYC,
+
+7
+00:00:06,560 --> 00:00:07,740
+business documents,
+
+8
+00:00:07,740 --> 00:00:08,620
+approvals,
+
+9
+00:00:08,620 --> 00:00:10,080
+transaction charges...
+
+10
+00:00:10,080 --> 00:00:10,630
+Especially
+
+11
+00:00:10,630 --> 00:00:11,900
+beginner developers ki,
+
+12
+00:00:11,900 --> 00:00:13,560
+idhantha oka challenge.
+
+13
+00:00:13,560 --> 00:00:14,760
+Mari payments integrate
+
+14
+00:00:14,760 --> 00:00:15,490
+cheyyadam inka
+
+15
+00:00:15,490 --> 00:00:16,630
+simple ga unte?
+
+16
+00:00:16,630 --> 00:00:17,360
+Andhuke...
+
+17
+00:00:17,360 --> 00:00:19,020
+we're building PayXa!
+
+18
+00:00:19,020 --> 00:00:19,960
+Free access,
+
+19
+00:00:19,960 --> 00:00:21,280
+simplified onboarding,
+
+20
+00:00:21,280 --> 00:00:22,520
+easy integrations...
+
+21
+00:00:22,520 --> 00:00:23,410
+Developers kosam
+
+22
+00:00:23,410 --> 00:00:24,360
+design chesthunna
+
+23
+00:00:24,360 --> 00:00:25,280
+Direct UPI
+
+24
+00:00:25,280 --> 00:00:27,080
+Payment Automation Platform.
+
+25
+00:00:27,080 --> 00:00:28,070
+So, how does
+
+26
+00:00:28,070 --> 00:00:29,270
+PayXa work?
+
+27
+00:00:29,270 --> 00:00:29,670
+Simply,
+
+28
+00:00:29,670 --> 00:00:30,820
+PayXa website lo
+
+29
+00:00:30,820 --> 00:00:32,040
+login avvandi.
+
+30
+00:00:32,040 --> 00:00:33,100
+Mee business details
+
+31
+00:00:33,100 --> 00:00:33,690
+enter chesi,
+
+32
+00:00:33,690 --> 00:00:34,800
+Merchant Dashboard ni
+
+33
+00:00:34,800 --> 00:00:35,990
+access cheyyandi.
+
+34
+00:00:35,990 --> 00:00:36,990
+PayXa Merchant App
+
+35
+00:00:36,990 --> 00:00:37,710
+install chesi,
+
+36
+00:00:37,710 --> 00:00:39,410
+account connect cheyyandi.
+
+37
+00:00:39,410 --> 00:00:40,460
+Required permissions
+
+38
+00:00:40,460 --> 00:00:41,090
+enable chesi,
+
+39
+00:00:41,090 --> 00:00:42,250
+mee UPI details
+
+40
+00:00:42,250 --> 00:00:43,580
+configure cheyyandi.
+
+41
+00:00:43,580 --> 00:00:44,020
+And now,
+
+42
+00:00:44,020 --> 00:00:45,540
+the interesting part...
+
+43
+00:00:45,540 --> 00:00:46,590
+Integration!
+
+44
+00:00:46,590 --> 00:00:47,920
+Ready-to-use scripts.
+
+45
+00:00:47,920 --> 00:00:49,110
+Drag and drop.
+
+46
+00:00:49,110 --> 00:00:50,120
+Simple copy-paste
+
+47
+00:00:50,120 --> 00:00:51,100
+integrations.
+
+48
+00:00:51,100 --> 00:00:53,400
+And developer-friendly APIs.
+
+49
+00:00:53,400 --> 00:00:54,860
+Mee website ki suitable ayye
+
+50
+00:00:54,860 --> 00:00:55,760
+integration method
+
+51
+00:00:55,760 --> 00:00:56,960
+choose chesukondi.
+
+52
+00:00:56,960 --> 00:00:58,480
+Customer PayXa Checkout lo
+
+53
+00:00:58,480 --> 00:01:00,030
+QR code scan chesi,
+
+54
+00:01:00,030 --> 00:01:01,890
+or supported UPI app dwara
+
+55
+00:01:01,890 --> 00:01:03,190
+payment cheyyachu.
+
+56
+00:01:03,190 --> 00:01:03,720
+Connected
+
+57
+00:01:03,720 --> 00:01:05,030
+PayXa Merchant App,
+
+58
+00:01:05,030 --> 00:01:06,390
+authorized payment alerts ni
+
+59
+00:01:06,390 --> 00:01:07,580
+detect chesthundhi.
+
+60
+00:01:07,580 --> 00:01:08,750
+Transaction details ni
+
+61
+00:01:08,750 --> 00:01:09,710
+website orders tho
+
+62
+00:01:09,710 --> 00:01:10,650
+match cheyyadaniki
+
+63
+00:01:10,650 --> 00:01:11,860
+help chesthundhi.
+
+64
+00:01:11,860 --> 00:01:12,660
+APIs,
+
+65
+00:01:12,660 --> 00:01:13,300
+Webhooks,
+
+66
+00:01:13,300 --> 00:01:14,560
+Merchant Dashboard...
+
+67
+00:01:14,560 --> 00:01:15,460
+Everything connected
+
+68
+00:01:15,460 --> 00:01:16,930
+in one workflow.
+
+69
+00:01:16,930 --> 00:01:18,460
+Meeru beginner developer aina,
+
+70
+00:01:18,460 --> 00:01:20,120
+experienced developer aina...
+
+71
+00:01:20,120 --> 00:01:21,080
+PayXa is being
+
+72
+00:01:21,080 --> 00:01:22,280
+built for you.
+
+73
+00:01:22,280 --> 00:01:23,950
+Spend more time building.
+
+74
+00:01:23,950 --> 00:01:25,400
+Less time waiting.
+
+75
+00:01:25,400 --> 00:01:26,200
+PayXa.
+
+76
+00:01:26,200 --> 00:01:27,320
+Your UPI.
+
+77
+00:01:27,320 --> 00:01:28,200
+Your Business.
+
+78
+00:01:28,200 --> 00:01:29,710
+Smarter Automation.
+
+79
+00:01:29,710 --> 00:01:30,630
+And this is just
+
+80
+00:01:30,630 --> 00:01:31,640
+the beginning...
+
+81
+00:01:31,640 --> 00:01:32,240
+PayXa is
+
+82
+00:01:32,240 --> 00:01:33,310
+coming soon!
+
+83
+00:01:33,310 --> 00:01:34,690
+Exclusive updates kosam
+
+84
+00:01:34,690 --> 00:01:35,640
+PayXa dot in ni
+
+85
+00:01:35,640 --> 00:01:36,760
+follow avvandi.
+
+86
+00:01:36,760 --> 00:01:37,710
+Post notifications
+
+87
+00:01:37,710 --> 00:01:38,670
+on chesukondi.
+
+88
+00:01:38,670 --> 00:01:39,580
+Stay tuned.
+
+89
+00:01:39,580 --> 00:01:40,940
+Be the first to know!
+
+90
+00:01:40,940 --> 00:01:41,500
+Powered by
+
+91
+00:01:41,500 --> 00:01:43,700
+CodeXa Agency.

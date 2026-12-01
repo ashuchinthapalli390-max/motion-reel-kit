@@ -1,0 +1,2 @@
+Captured from https://payu.in/ (official site header) on 2026-11-25T01:59:25.107Z
+box {"x":100,"y":25,"w":58.703125,"h":32}

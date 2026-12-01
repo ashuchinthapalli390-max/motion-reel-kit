@@ -1,0 +1,4 @@
+login desk -> https://payxa.in/login  "Log in · PayXa"
+login mob -> https://payxa.in/login  "Log in · PayXa"
+register desk -> https://payxa.in/register  "Create account · PayXa"
+register mob -> https://payxa.in/register  "Create account · PayXa"

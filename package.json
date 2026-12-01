@@ -1,0 +1,14 @@
+{
+  "name": "motion-reel-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voiceover-synced motion graphics videos (9:16 / 16:9) authored in HTML/CSS/JS and rendered frame-exact with headless Chrome/Edge.",
+  "type": "module",
+  "scripts": {
+    "render": "node kit/tools/render.mjs",
+    "preview": "node kit/tools/render.mjs --serve 1 --port 8790"
+  },
+  "dependencies": {
+    "puppeteer-core": "23.11.1"
+  }
+}

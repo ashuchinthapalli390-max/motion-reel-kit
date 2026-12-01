@@ -1,0 +1,37 @@
+/* Starter layout. Base rules = 9:16 (1080x1920). .fmt-16x9 rules = 16:9 (1920x1080).
+   Keep key content inside the safe zone: 9:16 -> y 200..1420 (captions 1438+), 16:9 -> y 140..800 (captions H-250). */
+.s1-kicker{left:64px;top:520px}
+.s1-l1,.s1-l2{left:58px;font-size:136px}
+.s1-l1{top:560px}.s1-l2{top:700px}
+.s1-streak{left:-60px;width:1200px;top:900px}
+.s1-flare{left:780px;top:888px}
+
+.s2-title{left:58px;top:250px;font-size:96px;line-height:.95}
+.s2-browser{left:70px;top:520px;width:940px;height:644px}
+.s2-phone{left:640px;top:760px;width:320px;height:660px}
+
+.s3-title{left:58px;top:250px;font-size:96px;line-height:.95}
+.s3-card{left:56px;width:968px;height:200px}
+.s3-c1{top:520px}.s3-c2{top:740px}.s3-c3{top:960px}
+
+.s4-logo{left:280px;top:480px;width:520px}
+.s4-tag{left:0;right:0;top:960px;text-align:center}
+.s4-handle{left:0;right:0;top:1120px;text-align:center;font-size:64px}
+
+.fmt-16x9 .s1-kicker{left:120px;top:300px}
+.fmt-16x9 .s1-l1,.fmt-16x9 .s1-l2{left:112px;font-size:190px}
+.fmt-16x9 .s1-l1{top:330px}.fmt-16x9 .s1-l2{top:500px}
+.fmt-16x9 .s1-streak{left:-60px;width:2040px;top:720px}
+.fmt-16x9 .s1-flare{left:1280px;top:708px}
+
+.fmt-16x9 .s2-title{left:120px;top:300px;font-size:76px}
+.fmt-16x9 .s2-browser{left:780px;top:140px;width:1020px;height:630px}
+.fmt-16x9 .s2-phone{left:720px;top:330px;width:230px;height:480px}
+
+.fmt-16x9 .s3-title{left:120px;top:150px;font-size:88px}
+.fmt-16x9 .s3-card{width:540px;height:400px;top:360px}
+.fmt-16x9 .s3-c1{left:120px}.fmt-16x9 .s3-c2{left:690px}.fmt-16x9 .s3-c3{left:1260px}
+
+.fmt-16x9 .s4-logo{left:740px;top:130px;width:440px}
+.fmt-16x9 .s4-tag{top:520px}
+.fmt-16x9 .s4-handle{top:660px;font-size:58px}

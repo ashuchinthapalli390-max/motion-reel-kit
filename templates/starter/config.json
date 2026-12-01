@@ -1,0 +1,9 @@
+{
+ "name": "starter",
+ "width": 1080, "height": 1920, "fps": 30, "duration": 12.5,
+ "vo": "voiceover/vo.mp3",
+ "parts": ["parts/p1.html"],
+ "scripts": ["scenes.js"],
+ "css": ["project.css"],
+ "captions": true
+}

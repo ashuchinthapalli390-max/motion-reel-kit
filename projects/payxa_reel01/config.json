@@ -1,0 +1,9 @@
+{
+  "name": "PayXa_Reel01",
+  "width": 1080, "height": 1920, "fps": 30, "duration": 87.5,
+  "vo": "voiceover/vo.flac",
+  "parts": ["parts/p1.html", "parts/p2.html", "parts/p3.html", "parts/p4.html"],
+  "scripts": ["scenes1.js", "scenes2.js"],
+  "css": [],
+  "captions": false
+}

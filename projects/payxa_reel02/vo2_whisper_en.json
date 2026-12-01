@@ -1,0 +1,1352 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.96,
+  "text": "Did you build your first website?",
+  "words": [
+   {
+    "w": "Did",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "you",
+    "s": 0.26,
+    "e": 0.26
+   },
+   {
+    "w": "build",
+    "s": 0.26,
+    "e": 0.28
+   },
+   {
+    "w": "your",
+    "s": 0.28,
+    "e": 0.28
+   },
+   {
+    "w": "first",
+    "s": 0.28,
+    "e": 0.62
+   },
+   {
+    "w": "website?",
+    "s": 0.62,
+    "e": 0.96
+   }
+  ]
+ },
+ {
+  "start": 1.94,
+  "end": 3.16,
+  "text": "But are you struggling to integrate the payment gateway?",
+  "words": [
+   {
+    "w": "But",
+    "s": 1.94,
+    "e": 2.36
+   },
+   {
+    "w": "are",
+    "s": 2.36,
+    "e": 2.48
+   },
+   {
+    "w": "you",
+    "s": 2.48,
+    "e": 2.48
+   },
+   {
+    "w": "struggling",
+    "s": 2.48,
+    "e": 2.48
+   },
+   {
+    "w": "to",
+    "s": 2.48,
+    "e": 2.48
+   },
+   {
+    "w": "integrate",
+    "s": 2.48,
+    "e": 2.48
+   },
+   {
+    "w": "the",
+    "s": 2.48,
+    "e": 2.48
+   },
+   {
+    "w": "payment",
+    "s": 2.48,
+    "e": 2.78
+   },
+   {
+    "w": "gateway?",
+    "s": 2.78,
+    "e": 3.16
+   }
+  ]
+ },
+ {
+  "start": 5.56,
+  "end": 9.56,
+  "text": "KYC, business documents, approvals, transaction charges,",
+  "words": [
+   {
+    "w": "KYC,",
+    "s": 5.56,
+    "e": 6.32
+   },
+   {
+    "w": "business",
+    "s": 6.56,
+    "e": 6.82
+   },
+   {
+    "w": "documents,",
+    "s": 6.82,
+    "e": 7.4
+   },
+   {
+    "w": "approvals,",
+    "s": 7.74,
+    "e": 8.32
+   },
+   {
+    "w": "transaction",
+    "s": 8.62,
+    "e": 9.04
+   },
+   {
+    "w": "charges,",
+    "s": 9.04,
+    "e": 9.56
+   }
+  ]
+ },
+ {
+  "start": 10.06,
+  "end": 12.88,
+  "text": "especially beginners' developers have all these challenges.",
+  "words": [
+   {
+    "w": "especially",
+    "s": 10.06,
+    "e": 10.44
+   },
+   {
+    "w": "beginners'",
+    "s": 10.44,
+    "e": 11.0
+   },
+   {
+    "w": "developers",
+    "s": 11.08,
+    "e": 11.5
+   },
+   {
+    "w": "have",
+    "s": 11.5,
+    "e": 11.88
+   },
+   {
+    "w": "all",
+    "s": 11.88,
+    "e": 12.12
+   },
+   {
+    "w": "these",
+    "s": 12.12,
+    "e": 12.12
+   },
+   {
+    "w": "challenges.",
+    "s": 12.12,
+    "e": 12.88
+   }
+  ]
+ },
+ {
+  "start": 13.46,
+  "end": 15.94,
+  "text": "What if the payments are simpler to integrate?",
+  "words": [
+   {
+    "w": "What",
+    "s": 13.46,
+    "e": 13.7
+   },
+   {
+    "w": "if",
+    "s": 13.7,
+    "e": 13.82
+   },
+   {
+    "w": "the",
+    "s": 13.82,
+    "e": 13.86
+   },
+   {
+    "w": "payments",
+    "s": 13.86,
+    "e": 14.16
+   },
+   {
+    "w": "are",
+    "s": 14.16,
+    "e": 14.82
+   },
+   {
+    "w": "simpler",
+    "s": 14.82,
+    "e": 15.8
+   },
+   {
+    "w": "to",
+    "s": 15.8,
+    "e": 15.94
+   },
+   {
+    "w": "integrate?",
+    "s": 15.94,
+    "e": 15.94
+   }
+  ]
+ },
+ {
+  "start": 16.42,
+  "end": 18.68,
+  "text": "That's why we're building PayXR.",
+  "words": [
+   {
+    "w": "That's",
+    "s": 16.42,
+    "e": 16.98
+   },
+   {
+    "w": "why",
+    "s": 16.98,
+    "e": 16.98
+   },
+   {
+    "w": "we're",
+    "s": 16.98,
+    "e": 17.62
+   },
+   {
+    "w": "building",
+    "s": 17.62,
+    "e": 17.94
+   },
+   {
+    "w": "PayXR.",
+    "s": 17.94,
+    "e": 18.68
+   }
+  ]
+ },
+ {
+  "start": 18.98,
+  "end": 22.14,
+  "text": "Free access, simplified onboarding, easy integrations.",
+  "words": [
+   {
+    "w": "Free",
+    "s": 18.98,
+    "e": 19.24
+   },
+   {
+    "w": "access,",
+    "s": 19.24,
+    "e": 19.56
+   },
+   {
+    "w": "simplified",
+    "s": 19.96,
+    "e": 20.3
+   },
+   {
+    "w": "onboarding,",
+    "s": 20.3,
+    "e": 21.08
+   },
+   {
+    "w": "easy",
+    "s": 21.28,
+    "e": 21.46
+   },
+   {
+    "w": "integrations.",
+    "s": 21.46,
+    "e": 22.14
+   }
+  ]
+ },
+ {
+  "start": 23.74,
+  "end": 26.72,
+  "text": "Direct UPI payment automation platform designed for developers.",
+  "words": [
+   {
+    "w": "Direct",
+    "s": 23.74,
+    "e": 24.5
+   },
+   {
+    "w": "UPI",
+    "s": 24.5,
+    "e": 25.26
+   },
+   {
+    "w": "payment",
+    "s": 25.26,
+    "e": 25.56
+   },
+   {
+    "w": "automation",
+    "s": 25.56,
+    "e": 26.18
+   },
+   {
+    "w": "platform",
+    "s": 26.18,
+    "e": 26.68
+   },
+   {
+    "w": "designed",
+    "s": 26.68,
+    "e": 26.72
+   },
+   {
+    "w": "for",
+    "s": 26.72,
+    "e": 26.72
+   },
+   {
+    "w": "developers.",
+    "s": 26.72,
+    "e": 26.72
+   }
+  ]
+ },
+ {
+  "start": 26.92,
+  "end": 28.74,
+  "text": "So, how does PayXR work?",
+  "words": [
+   {
+    "w": "So,",
+    "s": 26.92,
+    "e": 27.38
+   },
+   {
+    "w": "how",
+    "s": 27.62,
+    "e": 27.86
+   },
+   {
+    "w": "does",
+    "s": 27.86,
+    "e": 28.04
+   },
+   {
+    "w": "PayXR",
+    "s": 28.04,
+    "e": 28.52
+   },
+   {
+    "w": "work?",
+    "s": 28.52,
+    "e": 28.74
+   }
+  ]
+ },
+ {
+  "start": 28.74,
+  "end": 30.88,
+  "text": "Simply, log in to PayXR's website.",
+  "words": [
+   {
+    "w": "Simply,",
+    "s": 28.74,
+    "e": 29.58
+   },
+   {
+    "w": "log",
+    "s": 29.92,
+    "e": 30.06
+   },
+   {
+    "w": "in",
+    "s": 30.06,
+    "e": 30.06
+   },
+   {
+    "w": "to",
+    "s": 30.06,
+    "e": 30.06
+   },
+   {
+    "w": "PayXR's",
+    "s": 30.06,
+    "e": 30.46
+   },
+   {
+    "w": "website.",
+    "s": 30.46,
+    "e": 30.88
+   }
+  ]
+ },
+ {
+  "start": 31.9,
+  "end": 34.66,
+  "text": "Enter your business details and access the merchant dashboard.",
+  "words": [
+   {
+    "w": "Enter",
+    "s": 31.9,
+    "e": 32.08
+   },
+   {
+    "w": "your",
+    "s": 32.08,
+    "e": 32.1
+   },
+   {
+    "w": "business",
+    "s": 32.1,
+    "e": 32.44
+   },
+   {
+    "w": "details",
+    "s": 32.44,
+    "e": 32.94
+   },
+   {
+    "w": "and",
+    "s": 32.94,
+    "e": 33.64
+   },
+   {
+    "w": "access",
+    "s": 33.64,
+    "e": 33.64
+   },
+   {
+    "w": "the",
+    "s": 33.64,
+    "e": 33.78
+   },
+   {
+    "w": "merchant",
+    "s": 33.78,
+    "e": 34.1
+   },
+   {
+    "w": "dashboard.",
+    "s": 34.1,
+    "e": 34.66
+   }
+  ]
+ },
+ {
+  "start": 35.76,
+  "end": 38.36,
+  "text": "Install PayXR's merchant app and connect the account.",
+  "words": [
+   {
+    "w": "Install",
+    "s": 35.76,
+    "e": 36.0
+   },
+   {
+    "w": "PayXR's",
+    "s": 36.0,
+    "e": 36.46
+   },
+   {
+    "w": "merchant",
+    "s": 36.46,
+    "e": 36.72
+   },
+   {
+    "w": "app",
+    "s": 36.72,
+    "e": 37.1
+   },
+   {
+    "w": "and",
+    "s": 37.1,
+    "e": 37.92
+   },
+   {
+    "w": "connect",
+    "s": 37.92,
+    "e": 38.02
+   },
+   {
+    "w": "the",
+    "s": 38.02,
+    "e": 38.02
+   },
+   {
+    "w": "account.",
+    "s": 38.02,
+    "e": 38.36
+   }
+  ]
+ },
+ {
+  "start": 39.34,
+  "end": 42.36,
+  "text": "Enable required permissions and configure your UPI details.",
+  "words": [
+   {
+    "w": "Enable",
+    "s": 39.34,
+    "e": 39.64
+   },
+   {
+    "w": "required",
+    "s": 39.64,
+    "e": 39.7
+   },
+   {
+    "w": "permissions",
+    "s": 39.7,
+    "e": 40.64
+   },
+   {
+    "w": "and",
+    "s": 40.64,
+    "e": 41.26
+   },
+   {
+    "w": "configure",
+    "s": 41.26,
+    "e": 41.32
+   },
+   {
+    "w": "your",
+    "s": 41.32,
+    "e": 41.36
+   },
+   {
+    "w": "UPI",
+    "s": 41.36,
+    "e": 41.92
+   },
+   {
+    "w": "details.",
+    "s": 41.92,
+    "e": 42.36
+   }
+  ]
+ },
+ {
+  "start": 43.54,
+  "end": 45.18,
+  "text": "And now, the interesting part.",
+  "words": [
+   {
+    "w": "And",
+    "s": 43.54,
+    "e": 43.72
+   },
+   {
+    "w": "now,",
+    "s": 43.72,
+    "e": 44.06
+   },
+   {
+    "w": "the",
+    "s": 44.26,
+    "e": 44.32
+   },
+   {
+    "w": "interesting",
+    "s": 44.32,
+    "e": 44.8
+   },
+   {
+    "w": "part.",
+    "s": 44.8,
+    "e": 45.18
+   }
+  ]
+ },
+ {
+  "start": 45.54,
+  "end": 48.78,
+  "text": "Integration. Ready to use scripts, drag and drop,",
+  "words": [
+   {
+    "w": "Integration.",
+    "s": 45.54,
+    "e": 45.92
+   },
+   {
+    "w": "Ready",
+    "s": 46.52,
+    "e": 46.82
+   },
+   {
+    "w": "to",
+    "s": 46.82,
+    "e": 47.0
+   },
+   {
+    "w": "use",
+    "s": 47.0,
+    "e": 47.2
+   },
+   {
+    "w": "scripts,",
+    "s": 47.2,
+    "e": 47.5
+   },
+   {
+    "w": "drag",
+    "s": 47.88,
+    "e": 48.18
+   },
+   {
+    "w": "and",
+    "s": 48.18,
+    "e": 48.5
+   },
+   {
+    "w": "drop,",
+    "s": 48.5,
+    "e": 48.78
+   }
+  ]
+ },
+ {
+  "start": 49.08,
+  "end": 52.88,
+  "text": "simple copy-paste integrations and developer-friendly APIs.",
+  "words": [
+   {
+    "w": "simple",
+    "s": 49.08,
+    "e": 49.48
+   },
+   {
+    "w": "copy",
+    "s": 49.48,
+    "e": 49.8
+   },
+   {
+    "w": "-paste",
+    "s": 49.8,
+    "e": 50.1
+   },
+   {
+    "w": "integrations",
+    "s": 50.1,
+    "e": 50.76
+   },
+   {
+    "w": "and",
+    "s": 50.76,
+    "e": 51.4
+   },
+   {
+    "w": "developer",
+    "s": 51.4,
+    "e": 51.96
+   },
+   {
+    "w": "-friendly",
+    "s": 51.96,
+    "e": 52.32
+   },
+   {
+    "w": "APIs.",
+    "s": 52.32,
+    "e": 52.88
+   }
+  ]
+ },
+ {
+  "start": 53.38,
+  "end": 55.98,
+  "text": "Choose the integration method suitable for your website.",
+  "words": [
+   {
+    "w": "Choose",
+    "s": 53.38,
+    "e": 53.52
+   },
+   {
+    "w": "the",
+    "s": 53.52,
+    "e": 53.52
+   },
+   {
+    "w": "integration",
+    "s": 53.52,
+    "e": 55.24
+   },
+   {
+    "w": "method",
+    "s": 55.24,
+    "e": 55.76
+   },
+   {
+    "w": "suitable",
+    "s": 55.76,
+    "e": 55.98
+   },
+   {
+    "w": "for",
+    "s": 55.98,
+    "e": 55.98
+   },
+   {
+    "w": "your",
+    "s": 55.98,
+    "e": 55.98
+   },
+   {
+    "w": "website.",
+    "s": 55.98,
+    "e": 55.98
+   }
+  ]
+ },
+ {
+  "start": 56.98,
+  "end": 59.34,
+  "text": "Customers can scan QR codes in PayXR checkout",
+  "words": [
+   {
+    "w": "Customers",
+    "s": 56.98,
+    "e": 57.56
+   },
+   {
+    "w": "can",
+    "s": 57.56,
+    "e": 57.84
+   },
+   {
+    "w": "scan",
+    "s": 57.84,
+    "e": 58.24
+   },
+   {
+    "w": "QR",
+    "s": 58.24,
+    "e": 58.74
+   },
+   {
+    "w": "codes",
+    "s": 58.74,
+    "e": 59.14
+   },
+   {
+    "w": "in",
+    "s": 59.14,
+    "e": 59.34
+   },
+   {
+    "w": "PayXR",
+    "s": 59.34,
+    "e": 59.34
+   },
+   {
+    "w": "checkout",
+    "s": 59.34,
+    "e": 59.34
+   }
+  ]
+ },
+ {
+  "start": 59.98,
+  "end": 61.94,
+  "text": "or can pay through the supported UPI app.",
+  "words": [
+   {
+    "w": "or",
+    "s": 59.76,
+    "e": 60.16
+   },
+   {
+    "w": "can",
+    "s": 60.16,
+    "e": 60.42
+   },
+   {
+    "w": "pay",
+    "s": 60.42,
+    "e": 60.42
+   },
+   {
+    "w": "through",
+    "s": 60.42,
+    "e": 60.42
+   },
+   {
+    "w": "the",
+    "s": 60.42,
+    "e": 60.42
+   },
+   {
+    "w": "supported",
+    "s": 60.42,
+    "e": 60.78
+   },
+   {
+    "w": "UPI",
+    "s": 60.78,
+    "e": 61.44
+   },
+   {
+    "w": "app.",
+    "s": 61.44,
+    "e": 61.94
+   }
+  ]
+ },
+ {
+  "start": 62.9,
+  "end": 64.76,
+  "text": "Connected PayXR merchant app",
+  "words": [
+   {
+    "w": "Connected",
+    "s": 62.9,
+    "e": 63.64
+   },
+   {
+    "w": "PayXR",
+    "s": 63.64,
+    "e": 64.12
+   },
+   {
+    "w": "merchant",
+    "s": 64.12,
+    "e": 64.34
+   },
+   {
+    "w": "app",
+    "s": 64.34,
+    "e": 64.76
+   }
+  ]
+ },
+ {
+  "start": 64.76,
+  "end": 66.34,
+  "text": "detects authorized payment alerts,",
+  "words": [
+   {
+    "w": "detects",
+    "s": 64.76,
+    "e": 65.18
+   },
+   {
+    "w": "authorized",
+    "s": 65.18,
+    "e": 65.34
+   },
+   {
+    "w": "payment",
+    "s": 65.34,
+    "e": 65.78
+   },
+   {
+    "w": "alerts,",
+    "s": 65.78,
+    "e": 66.34
+   }
+  ]
+ },
+ {
+  "start": 67.32,
+  "end": 69.7,
+  "text": "helps to match transaction details with website orders.",
+  "words": [
+   {
+    "w": "helps",
+    "s": 67.32,
+    "e": 67.6
+   },
+   {
+    "w": "to",
+    "s": 67.6,
+    "e": 67.6
+   },
+   {
+    "w": "match",
+    "s": 67.6,
+    "e": 67.6
+   },
+   {
+    "w": "transaction",
+    "s": 67.6,
+    "e": 68.04
+   },
+   {
+    "w": "details",
+    "s": 68.04,
+    "e": 68.56
+   },
+   {
+    "w": "with",
+    "s": 68.56,
+    "e": 68.72
+   },
+   {
+    "w": "website",
+    "s": 68.72,
+    "e": 69.14
+   },
+   {
+    "w": "orders.",
+    "s": 69.14,
+    "e": 69.7
+   }
+  ]
+ },
+ {
+  "start": 71.72,
+  "end": 74.16,
+  "text": "APIs, webhooks, merchant dashboard,",
+  "words": [
+   {
+    "w": "APIs,",
+    "s": 71.72,
+    "e": 72.2
+   },
+   {
+    "w": "webhooks,",
+    "s": 72.66,
+    "e": 73.22
+   },
+   {
+    "w": "merchant",
+    "s": 73.3,
+    "e": 73.62
+   },
+   {
+    "w": "dashboard,",
+    "s": 73.62,
+    "e": 74.16
+   }
+  ]
+ },
+ {
+  "start": 74.52,
+  "end": 76.52,
+  "text": "everything connected in one workflow.",
+  "words": [
+   {
+    "w": "everything",
+    "s": 74.52,
+    "e": 74.94
+   },
+   {
+    "w": "connected",
+    "s": 74.94,
+    "e": 75.46
+   },
+   {
+    "w": "in",
+    "s": 75.46,
+    "e": 75.78
+   },
+   {
+    "w": "one",
+    "s": 75.78,
+    "e": 76.08
+   },
+   {
+    "w": "workflow.",
+    "s": 76.08,
+    "e": 76.52
+   }
+  ]
+ },
+ {
+  "start": 76.94,
+  "end": 79.52,
+  "text": "Whether you're a beginner developer or an experienced developer,",
+  "words": [
+   {
+    "w": "Whether",
+    "s": 76.94,
+    "e": 77.08
+   },
+   {
+    "w": "you're",
+    "s": 77.08,
+    "e": 77.14
+   },
+   {
+    "w": "a",
+    "s": 77.14,
+    "e": 77.2
+   },
+   {
+    "w": "beginner",
+    "s": 77.2,
+    "e": 77.46
+   },
+   {
+    "w": "developer",
+    "s": 77.46,
+    "e": 77.82
+   },
+   {
+    "w": "or",
+    "s": 77.82,
+    "e": 78.44
+   },
+   {
+    "w": "an",
+    "s": 78.44,
+    "e": 78.52
+   },
+   {
+    "w": "experienced",
+    "s": 78.52,
+    "e": 79.06
+   },
+   {
+    "w": "developer,",
+    "s": 79.06,
+    "e": 79.52
+   }
+  ]
+ },
+ {
+  "start": 80.0,
+  "end": 81.9,
+  "text": "PayXR is being built for you.",
+  "words": [
+   {
+    "w": "PayXR",
+    "s": 80.0,
+    "e": 80.62
+   },
+   {
+    "w": "is",
+    "s": 80.62,
+    "e": 80.82
+   },
+   {
+    "w": "being",
+    "s": 80.82,
+    "e": 81.04
+   },
+   {
+    "w": "built",
+    "s": 81.04,
+    "e": 81.38
+   },
+   {
+    "w": "for",
+    "s": 81.38,
+    "e": 81.64
+   },
+   {
+    "w": "you.",
+    "s": 81.64,
+    "e": 81.9
+   }
+  ]
+ },
+ {
+  "start": 82.26,
+  "end": 84.92,
+  "text": "Spend more time building, less time waiting.",
+  "words": [
+   {
+    "w": "Spend",
+    "s": 82.26,
+    "e": 82.64
+   },
+   {
+    "w": "more",
+    "s": 82.64,
+    "e": 82.92
+   },
+   {
+    "w": "time",
+    "s": 82.92,
+    "e": 83.14
+   },
+   {
+    "w": "building,",
+    "s": 83.14,
+    "e": 83.52
+   },
+   {
+    "w": "less",
+    "s": 83.88,
+    "e": 84.2
+   },
+   {
+    "w": "time",
+    "s": 84.2,
+    "e": 84.54
+   },
+   {
+    "w": "waiting.",
+    "s": 84.54,
+    "e": 84.92
+   }
+  ]
+ },
+ {
+  "start": 84.92,
+  "end": 87.78,
+  "text": "PayXR. Your UPI, your business.",
+  "words": [
+   {
+    "w": "PayXR.",
+    "s": 84.92,
+    "e": 85.92
+   },
+   {
+    "w": "Your",
+    "s": 86.18,
+    "e": 86.34
+   },
+   {
+    "w": "UPI,",
+    "s": 86.34,
+    "e": 86.98
+   },
+   {
+    "w": "your",
+    "s": 87.32,
+    "e": 87.44
+   },
+   {
+    "w": "business.",
+    "s": 87.44,
+    "e": 87.78
+   }
+  ]
+ },
+ {
+  "start": 88.2,
+  "end": 89.14,
+  "text": "Smarter automation.",
+  "words": [
+   {
+    "w": "Smarter",
+    "s": 88.2,
+    "e": 88.64
+   },
+   {
+    "w": "automation.",
+    "s": 88.64,
+    "e": 89.14
+   }
+  ]
+ },
+ {
+  "start": 89.68,
+  "end": 91.16,
+  "text": "And this is just the beginning.",
+  "words": [
+   {
+    "w": "And",
+    "s": 89.68,
+    "e": 89.9
+   },
+   {
+    "w": "this",
+    "s": 89.9,
+    "e": 90.16
+   },
+   {
+    "w": "is",
+    "s": 90.16,
+    "e": 90.42
+   },
+   {
+    "w": "just",
+    "s": 90.42,
+    "e": 90.7
+   },
+   {
+    "w": "the",
+    "s": 90.7,
+    "e": 90.92
+   },
+   {
+    "w": "beginning.",
+    "s": 90.92,
+    "e": 91.16
+   }
+  ]
+ },
+ {
+  "start": 91.58,
+  "end": 92.88,
+  "text": "PayXR is coming soon.",
+  "words": [
+   {
+    "w": "PayXR",
+    "s": 91.58,
+    "e": 92.12
+   },
+   {
+    "w": "is",
+    "s": 92.12,
+    "e": 92.3
+   },
+   {
+    "w": "coming",
+    "s": 92.3,
+    "e": 92.52
+   },
+   {
+    "w": "soon.",
+    "s": 92.52,
+    "e": 92.88
+   }
+  ]
+ },
+ {
+  "start": 93.26,
+  "end": 95.68,
+  "text": "For exclusive updates, follow PayXR.in.",
+  "words": [
+   {
+    "w": "For",
+    "s": 93.26,
+    "e": 93.4
+   },
+   {
+    "w": "exclusive",
+    "s": 93.4,
+    "e": 93.8
+   },
+   {
+    "w": "updates,",
+    "s": 93.8,
+    "e": 94.18
+   },
+   {
+    "w": "follow",
+    "s": 94.58,
+    "e": 94.9
+   },
+   {
+    "w": "PayXR",
+    "s": 94.9,
+    "e": 95.26
+   },
+   {
+    "w": ".in.",
+    "s": 95.26,
+    "e": 95.68
+   }
+  ]
+ },
+ {
+  "start": 96.58,
+  "end": 97.58,
+  "text": "Turn on post notifications.",
+  "words": [
+   {
+    "w": "Turn",
+    "s": 96.58,
+    "e": 96.78
+   },
+   {
+    "w": "on",
+    "s": 96.78,
+    "e": 96.78
+   },
+   {
+    "w": "post",
+    "s": 96.78,
+    "e": 96.88
+   },
+   {
+    "w": "notifications.",
+    "s": 96.88,
+    "e": 97.58
+   }
+  ]
+ },
+ {
+  "start": 98.6,
+  "end": 100.56,
+  "text": "Stay tuned. Be the first to know.",
+  "words": [
+   {
+    "w": "Stay",
+    "s": 98.6,
+    "e": 98.94
+   },
+   {
+    "w": "tuned.",
+    "s": 98.94,
+    "e": 99.26
+   },
+   {
+    "w": "Be",
+    "s": 99.6,
+    "e": 99.72
+   },
+   {
+    "w": "the",
+    "s": 99.72,
+    "e": 99.88
+   },
+   {
+    "w": "first",
+    "s": 99.88,
+    "e": 100.18
+   },
+   {
+    "w": "to",
+    "s": 100.18,
+    "e": 100.42
+   },
+   {
+    "w": "know.",
+    "s": 100.42,
+    "e": 100.56
+   }
+  ]
+ },
+ {
+  "start": 100.96,
+  "end": 102.6,
+  "text": "Powered by CodeXR Agency.",
+  "words": [
+   {
+    "w": "Powered",
+    "s": 100.96,
+    "e": 101.36
+   },
+   {
+    "w": "by",
+    "s": 101.36,
+    "e": 101.5
+   },
+   {
+    "w": "CodeXR",
+    "s": 101.5,
+    "e": 102.36
+   },
+   {
+    "w": "Agency.",
+    "s": 102.36,
+    "e": 102.6
+   }
+  ]
+ }
+]

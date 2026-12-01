@@ -1,0 +1,64 @@
+/* ===== Reel 02 components (extends the Reel 01 design system in styles/frames.css) ===== */
+.browser{position:absolute;border-radius:22px;overflow:hidden;background:#0c0b0e;border:1px solid rgba(255,255,255,.1);
+  box-shadow:0 50px 120px rgba(0,0,0,.7),0 0 0 1px rgba(0,0,0,.4)}
+.browser .bar{height:56px;background:#17151b;display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,.06)}
+.browser .bar i{width:13px;height:13px;border-radius:50%;background:#3a353f;display:block}
+.browser .bar i:first-child{background:#ED172B}
+.browser .url{margin-left:14px;flex:1;height:34px;border-radius:17px;background:#0c0b0e;font:500 17px Inter;color:#a5a5aa;display:flex;align-items:center;gap:8px;padding:0 16px;white-space:nowrap;overflow:hidden}
+.browser .url b{color:#f2efea;font-weight:600}
+.browser .view{position:absolute;left:0;right:0;top:56px;bottom:0;overflow:hidden}
+.browser .view img{position:absolute;left:0;top:0;width:100%;transform-origin:0 0}
+.light-browser{background:#fbfaf7}
+.light-browser .bar{background:#ece8e1}.light-browser .url{background:#fff;color:#777}
+
+.device{position:absolute;border-radius:70px;background:#0a0a0a;padding:14px;
+  box-shadow:0 0 0 2px #2c2c2c,0 0 0 8px #111,0 0 0 9px #3a3a3a,0 60px 130px rgba(0,0,0,.75)}
+.device .scr{position:relative;width:100%;height:100%;border-radius:57px;overflow:hidden;background:#f6f6f8}
+.device .scr img{position:absolute;left:0;top:0;width:100%}
+.device .isl{position:absolute;left:50%;top:24px;transform:translateX(-50%);width:120px;height:36px;background:#000;border-radius:20px;z-index:5}
+
+.editor{position:absolute;border-radius:22px;background:#0e0d12;border:1px solid rgba(255,255,255,.09);overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.65)}
+.editor .tabs{height:54px;background:#151319;display:flex;align-items:flex-end;gap:2px;padding:0 14px;border-bottom:1px solid rgba(255,255,255,.06)}
+.editor .tab{font:500 17px "JetBrains Mono";color:#77737d;padding:12px 18px;border-radius:10px 10px 0 0}
+.editor .tab.on{background:#0e0d12;color:#f2efea;box-shadow:inset 0 2px 0 #ED172B}
+.editor pre{margin:0;padding:22px 26px;font:500 23px/1.55 "JetBrains Mono";color:#d8d3cc;white-space:pre;counter-reset:ln}
+.editor .ln{color:#4b4751;display:inline-block;width:40px;user-select:none}
+.k1{color:#ff5c73}.k2{color:#f2efea}.k3{color:#8fd0ff}.k4{color:#6f6a74}.k5{color:#ffb86b}.k6{color:#9fe3b0}
+.hl{background:rgba(237,23,43,.18);box-shadow:inset 3px 0 0 #ED172B}
+
+.lcard{position:absolute;border-radius:26px;display:grid;place-items:center;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.lcard img{display:block}
+.lcard .cap{position:absolute;left:18px;bottom:14px;font:500 13px "JetBrains Mono";letter-spacing:.14em;text-transform:uppercase;opacity:.5}
+
+.doc{position:absolute;border-radius:18px;background:#f4f1ea;color:#111;box-shadow:0 30px 60px rgba(0,0,0,.45);padding:28px;overflow:hidden}
+.doc .h{font:800 26px Inter;letter-spacing:-.01em}
+.doc .ln2{height:12px;border-radius:6px;background:#d9d3c8;margin-top:14px}
+.doc .fld{margin-top:16px;font:500 15px "JetBrains Mono";color:#8a857c;text-transform:uppercase;letter-spacing:.1em}
+.doc .box{height:44px;border:2px solid #d3ccbf;border-radius:10px;margin-top:8px}
+
+.steptag{position:absolute;display:flex;align-items:center;gap:16px;font:700 20px "JetBrains Mono";letter-spacing:.18em;text-transform:uppercase;color:var(--paper)}
+.steptag b{display:grid;place-items:center;width:58px;height:58px;border-radius:16px;background:var(--red);color:#fff;font:900 24px Archivo;font-stretch:125%;letter-spacing:0}
+.preview-tag{position:absolute;z-index:30;font:600 14px "JetBrains Mono";letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border-radius:8px;
+  background:rgba(8,8,8,.72);color:#f2efea;border:1px solid rgba(242,239,234,.35)}
+.preview-tag i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ED172B;margin-right:8px;vertical-align:1px}
+
+.chipx{display:inline-flex;align-items:center;gap:12px;padding:14px 22px;border-radius:999px;background:#17151b;border:1.5px solid rgba(255,255,255,.12);
+  font:700 26px Inter;color:var(--paper);white-space:nowrap}
+.chipx.red{background:var(--red);border-color:transparent;color:#fff}
+
+.cursor{position:absolute;width:56px;height:72px;z-index:40;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.ring{position:absolute;border-radius:50%;border:3px solid var(--red);z-index:39}
+
+.wire2{position:absolute;overflow:visible;z-index:3}
+.wire2 path{fill:none;stroke:#ED172B;stroke-width:4;filter:drop-shadow(0 0 8px #ED172B)}
+.dotp{fill:#fff;filter:drop-shadow(0 0 10px #ED172B)}
+
+/* captions */
+#caps{position:absolute;left:60px;right:60px;top:1438px;height:190px;z-index:120;display:flex;align-items:flex-start;justify-content:center;pointer-events:none}
+#caps .line{font-family:Archivo,sans-serif;font-stretch:100%;font-weight:800;font-size:50px;line-height:1.12;letter-spacing:-.01em;text-align:center;color:#F2EFEA;
+  text-shadow:0 3px 18px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9);max-width:960px}
+#caps .w{display:inline-block;margin:0 .13em;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+#caps .w span{display:inline-block}
+#caps .w.red span{color:#ED172B;text-shadow:0 3px 18px rgba(0,0,0,.6)}
+#caps.ink .line{color:#080808;text-shadow:0 2px 14px rgba(242,239,234,.9)}
+#caps.ink .w.red span{color:#ED172B;text-shadow:none}

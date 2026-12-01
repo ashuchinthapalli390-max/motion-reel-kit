@@ -1,0 +1,2 @@
+Captured from https://razorpay.com/ (official site header) on 2026-11-25T01:58:54.310Z
+box {"x":128,"y":92.390625,"w":100,"h":21}

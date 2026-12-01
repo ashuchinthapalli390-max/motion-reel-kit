@@ -1,0 +1,1180 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.72,
+  "text": "Your business is online and customers are ready.",
+  "words": [
+   {
+    "w": "Your",
+    "s": 0.0,
+    "e": 0.18
+   },
+   {
+    "w": "business",
+    "s": 0.18,
+    "e": 0.5
+   },
+   {
+    "w": "is",
+    "s": 0.5,
+    "e": 0.66
+   },
+   {
+    "w": "online",
+    "s": 0.66,
+    "e": 0.94
+   },
+   {
+    "w": "and",
+    "s": 0.94,
+    "e": 1.8
+   },
+   {
+    "w": "customers",
+    "s": 1.8,
+    "e": 2.3
+   },
+   {
+    "w": "are",
+    "s": 2.3,
+    "e": 2.46
+   },
+   {
+    "w": "ready.",
+    "s": 2.46,
+    "e": 2.72
+   }
+  ]
+ },
+ {
+  "start": 3.54,
+  "end": 4.44,
+  "text": "Orders are also coming.",
+  "words": [
+   {
+    "w": "Orders",
+    "s": 3.54,
+    "e": 3.96
+   },
+   {
+    "w": "are",
+    "s": 3.96,
+    "e": 4.14
+   },
+   {
+    "w": "also",
+    "s": 4.14,
+    "e": 4.22
+   },
+   {
+    "w": "coming.",
+    "s": 4.22,
+    "e": 4.44
+   }
+  ]
+ },
+ {
+  "start": 5.02,
+  "end": 8.68,
+  "text": "But are you checking screenshots to confirm the payments?",
+  "words": [
+   {
+    "w": "But",
+    "s": 5.02,
+    "e": 5.28
+   },
+   {
+    "w": "are",
+    "s": 5.28,
+    "e": 6.02
+   },
+   {
+    "w": "you",
+    "s": 6.02,
+    "e": 6.02
+   },
+   {
+    "w": "checking",
+    "s": 6.02,
+    "e": 6.5
+   },
+   {
+    "w": "screenshots",
+    "s": 6.5,
+    "e": 7.98
+   },
+   {
+    "w": "to",
+    "s": 7.98,
+    "e": 8.68
+   },
+   {
+    "w": "confirm",
+    "s": 8.68,
+    "e": 8.68
+   },
+   {
+    "w": "the",
+    "s": 8.68,
+    "e": 8.68
+   },
+   {
+    "w": "payments?",
+    "s": 8.68,
+    "e": 8.68
+   }
+  ]
+ },
+ {
+  "start": 9.12,
+  "end": 14.14,
+  "text": "For online payments, there are Razor Pay, Cash Free, Stripe, Pay You, gateways like that.",
+  "words": [
+   {
+    "w": "For",
+    "s": 9.12,
+    "e": 9.34
+   },
+   {
+    "w": "online",
+    "s": 9.34,
+    "e": 9.64
+   },
+   {
+    "w": "payments,",
+    "s": 9.64,
+    "e": 10.04
+   },
+   {
+    "w": "there",
+    "s": 10.7,
+    "e": 10.78
+   },
+   {
+    "w": "are",
+    "s": 10.78,
+    "e": 10.78
+   },
+   {
+    "w": "Razor",
+    "s": 10.78,
+    "e": 11.12
+   },
+   {
+    "w": "Pay,",
+    "s": 11.12,
+    "e": 11.3
+   },
+   {
+    "w": "Cash",
+    "s": 11.5,
+    "e": 11.76
+   },
+   {
+    "w": "Free,",
+    "s": 11.76,
+    "e": 12.04
+   },
+   {
+    "w": "Stripe,",
+    "s": 12.32,
+    "e": 12.74
+   },
+   {
+    "w": "Pay",
+    "s": 12.96,
+    "e": 13.12
+   },
+   {
+    "w": "You,",
+    "s": 13.12,
+    "e": 13.26
+   },
+   {
+    "w": "gateways",
+    "s": 13.32,
+    "e": 13.96
+   },
+   {
+    "w": "like",
+    "s": 13.96,
+    "e": 14.14
+   },
+   {
+    "w": "that.",
+    "s": 14.14,
+    "e": 14.14
+   }
+  ]
+ },
+ {
+  "start": 14.5,
+  "end": 20.38,
+  "text": "But if you accept some businesses like KYC, Approvals, Transaction Charges, Integration Challenges,",
+  "words": [
+   {
+    "w": "But",
+    "s": 14.5,
+    "e": 14.8
+   },
+   {
+    "w": "if",
+    "s": 14.8,
+    "e": 15.18
+   },
+   {
+    "w": "you",
+    "s": 15.18,
+    "e": 15.18
+   },
+   {
+    "w": "accept",
+    "s": 15.18,
+    "e": 15.18
+   },
+   {
+    "w": "some",
+    "s": 15.18,
+    "e": 15.18
+   },
+   {
+    "w": "businesses",
+    "s": 15.18,
+    "e": 15.68
+   },
+   {
+    "w": "like",
+    "s": 15.68,
+    "e": 16.24
+   },
+   {
+    "w": "KYC,",
+    "s": 16.24,
+    "e": 16.94
+   },
+   {
+    "w": "Approvals,",
+    "s": 17.16,
+    "e": 17.72
+   },
+   {
+    "w": "Transaction",
+    "s": 18.02,
+    "e": 18.52
+   },
+   {
+    "w": "Charges,",
+    "s": 18.52,
+    "e": 19.02
+   },
+   {
+    "w": "Integration",
+    "s": 19.32,
+    "e": 19.64
+   },
+   {
+    "w": "Challenges,",
+    "s": 19.64,
+    "e": 20.38
+   }
+  ]
+ },
+ {
+  "start": 20.84,
+  "end": 22.34,
+  "text": "it will take a long time to set up.",
+  "words": [
+   {
+    "w": "it",
+    "s": 20.84,
+    "e": 21.48
+   },
+   {
+    "w": "will",
+    "s": 21.48,
+    "e": 21.5
+   },
+   {
+    "w": "take",
+    "s": 21.5,
+    "e": 21.58
+   },
+   {
+    "w": "a",
+    "s": 21.58,
+    "e": 21.66
+   },
+   {
+    "w": "long",
+    "s": 21.66,
+    "e": 21.88
+   },
+   {
+    "w": "time",
+    "s": 21.88,
+    "e": 22.32
+   },
+   {
+    "w": "to",
+    "s": 22.32,
+    "e": 22.34
+   },
+   {
+    "w": "set",
+    "s": 22.34,
+    "e": 22.34
+   },
+   {
+    "w": "up.",
+    "s": 22.34,
+    "e": 22.34
+   }
+  ]
+ },
+ {
+  "start": 23.02,
+  "end": 26.96,
+  "text": "Okay, if you accept direct UPI, customer QR will scan it.",
+  "words": [
+   {
+    "w": "Okay,",
+    "s": 23.02,
+    "e": 23.28
+   },
+   {
+    "w": "if",
+    "s": 23.46,
+    "e": 23.78
+   },
+   {
+    "w": "you",
+    "s": 23.78,
+    "e": 23.78
+   },
+   {
+    "w": "accept",
+    "s": 23.78,
+    "e": 23.78
+   },
+   {
+    "w": "direct",
+    "s": 23.78,
+    "e": 23.92
+   },
+   {
+    "w": "UPI,",
+    "s": 23.92,
+    "e": 24.36
+   },
+   {
+    "w": "customer",
+    "s": 25.22,
+    "e": 25.78
+   },
+   {
+    "w": "QR",
+    "s": 25.78,
+    "e": 26.28
+   },
+   {
+    "w": "will",
+    "s": 26.28,
+    "e": 26.34
+   },
+   {
+    "w": "scan",
+    "s": 26.34,
+    "e": 26.54
+   },
+   {
+    "w": "it.",
+    "s": 26.54,
+    "e": 26.96
+   }
+  ]
+ },
+ {
+  "start": 27.2,
+  "end": 29.52,
+  "text": "They will send screenshots saying that they have made payments.",
+  "words": [
+   {
+    "w": "They",
+    "s": 27.2,
+    "e": 27.52
+   },
+   {
+    "w": "will",
+    "s": 27.52,
+    "e": 27.7
+   },
+   {
+    "w": "send",
+    "s": 27.7,
+    "e": 27.7
+   },
+   {
+    "w": "screenshots",
+    "s": 27.7,
+    "e": 28.86
+   },
+   {
+    "w": "saying",
+    "s": 28.86,
+    "e": 29.52
+   },
+   {
+    "w": "that",
+    "s": 29.52,
+    "e": 29.52
+   },
+   {
+    "w": "they",
+    "s": 29.52,
+    "e": 29.52
+   },
+   {
+    "w": "have",
+    "s": 29.52,
+    "e": 29.52
+   },
+   {
+    "w": "made",
+    "s": 29.52,
+    "e": 29.52
+   },
+   {
+    "w": "payments.",
+    "s": 29.52,
+    "e": 29.52
+   }
+  ]
+ },
+ {
+  "start": 29.52,
+  "end": 32.4,
+  "text": "But if the payment is received or matched to the correct order,",
+  "words": [
+   {
+    "w": "But",
+    "s": 29.52,
+    "e": 30.06
+   },
+   {
+    "w": "if",
+    "s": 30.06,
+    "e": 30.38
+   },
+   {
+    "w": "the",
+    "s": 30.38,
+    "e": 30.44
+   },
+   {
+    "w": "payment",
+    "s": 30.44,
+    "e": 30.62
+   },
+   {
+    "w": "is",
+    "s": 30.62,
+    "e": 30.8
+   },
+   {
+    "w": "received",
+    "s": 30.8,
+    "e": 31.14
+   },
+   {
+    "w": "or",
+    "s": 31.14,
+    "e": 31.58
+   },
+   {
+    "w": "matched",
+    "s": 31.58,
+    "e": 31.86
+   },
+   {
+    "w": "to",
+    "s": 31.86,
+    "e": 31.86
+   },
+   {
+    "w": "the",
+    "s": 31.86,
+    "e": 31.86
+   },
+   {
+    "w": "correct",
+    "s": 31.86,
+    "e": 32.02
+   },
+   {
+    "w": "order,",
+    "s": 32.02,
+    "e": 32.4
+   }
+  ]
+ },
+ {
+  "start": 33.32,
+  "end": 34.8,
+  "text": "should you check every transaction manually?",
+  "words": [
+   {
+    "w": "should",
+    "s": 33.32,
+    "e": 33.6
+   },
+   {
+    "w": "you",
+    "s": 33.6,
+    "e": 33.6
+   },
+   {
+    "w": "check",
+    "s": 33.6,
+    "e": 33.6
+   },
+   {
+    "w": "every",
+    "s": 33.6,
+    "e": 33.66
+   },
+   {
+    "w": "transaction",
+    "s": 33.66,
+    "e": 34.32
+   },
+   {
+    "w": "manually?",
+    "s": 34.32,
+    "e": 34.8
+   }
+  ]
+ },
+ {
+  "start": 35.98,
+  "end": 37.88,
+  "text": "Your business deserves something better.",
+  "words": [
+   {
+    "w": "Your",
+    "s": 35.98,
+    "e": 36.18
+   },
+   {
+    "w": "business",
+    "s": 36.18,
+    "e": 36.56
+   },
+   {
+    "w": "deserves",
+    "s": 36.56,
+    "e": 37.04
+   },
+   {
+    "w": "something",
+    "s": 37.04,
+    "e": 37.48
+   },
+   {
+    "w": "better.",
+    "s": 37.48,
+    "e": 37.88
+   }
+  ]
+ },
+ {
+  "start": 38.26,
+  "end": 43.78,
+  "text": "So, introducing PayXR, a smarter direct UPI payment automation platform.",
+  "words": [
+   {
+    "w": "So,",
+    "s": 38.26,
+    "e": 38.54
+   },
+   {
+    "w": "introducing",
+    "s": 38.96,
+    "e": 39.66
+   },
+   {
+    "w": "PayXR,",
+    "s": 39.66,
+    "e": 40.56
+   },
+   {
+    "w": "a",
+    "s": 40.8,
+    "e": 40.96
+   },
+   {
+    "w": "smarter",
+    "s": 40.96,
+    "e": 41.36
+   },
+   {
+    "w": "direct",
+    "s": 41.36,
+    "e": 41.8
+   },
+   {
+    "w": "UPI",
+    "s": 41.8,
+    "e": 42.42
+   },
+   {
+    "w": "payment",
+    "s": 42.42,
+    "e": 42.68
+   },
+   {
+    "w": "automation",
+    "s": 42.68,
+    "e": 43.36
+   },
+   {
+    "w": "platform.",
+    "s": 43.36,
+    "e": 43.78
+   }
+  ]
+ },
+ {
+  "start": 44.26,
+  "end": 45.64,
+  "text": "Your customer will pay with UPI.",
+  "words": [
+   {
+    "w": "Your",
+    "s": 44.26,
+    "e": 44.48
+   },
+   {
+    "w": "customer",
+    "s": 44.48,
+    "e": 44.86
+   },
+   {
+    "w": "will",
+    "s": 44.86,
+    "e": 45.12
+   },
+   {
+    "w": "pay",
+    "s": 45.12,
+    "e": 45.12
+   },
+   {
+    "w": "with",
+    "s": 45.12,
+    "e": 45.12
+   },
+   {
+    "w": "UPI.",
+    "s": 45.12,
+    "e": 45.64
+   }
+  ]
+ },
+ {
+  "start": 46.5,
+  "end": 49.5,
+  "text": "Your connected PayXR app will detect authorized payment alerts.",
+  "words": [
+   {
+    "w": "Your",
+    "s": 46.5,
+    "e": 46.76
+   },
+   {
+    "w": "connected",
+    "s": 46.76,
+    "e": 47.16
+   },
+   {
+    "w": "PayXR",
+    "s": 47.16,
+    "e": 47.84
+   },
+   {
+    "w": "app",
+    "s": 47.84,
+    "e": 48.08
+   },
+   {
+    "w": "will",
+    "s": 48.08,
+    "e": 48.46
+   },
+   {
+    "w": "detect",
+    "s": 48.46,
+    "e": 48.46
+   },
+   {
+    "w": "authorized",
+    "s": 48.46,
+    "e": 48.66
+   },
+   {
+    "w": "payment",
+    "s": 48.66,
+    "e": 49.06
+   },
+   {
+    "w": "alerts.",
+    "s": 49.06,
+    "e": 49.5
+   }
+  ]
+ },
+ {
+  "start": 50.6,
+  "end": 53.64,
+  "text": "Transaction details will help you match with website orders.",
+  "words": [
+   {
+    "w": "Transaction",
+    "s": 50.6,
+    "e": 51.28
+   },
+   {
+    "w": "details",
+    "s": 51.28,
+    "e": 51.68
+   },
+   {
+    "w": "will",
+    "s": 51.68,
+    "e": 51.96
+   },
+   {
+    "w": "help",
+    "s": 51.96,
+    "e": 51.96
+   },
+   {
+    "w": "you",
+    "s": 51.96,
+    "e": 51.96
+   },
+   {
+    "w": "match",
+    "s": 51.96,
+    "e": 51.96
+   },
+   {
+    "w": "with",
+    "s": 51.96,
+    "e": 51.96
+   },
+   {
+    "w": "website",
+    "s": 51.96,
+    "e": 52.4
+   },
+   {
+    "w": "orders.",
+    "s": 52.4,
+    "e": 53.64
+   }
+  ]
+ },
+ {
+  "start": 54.84,
+  "end": 55.9,
+  "text": "You can review unclear payments.",
+  "words": [
+   {
+    "w": "You",
+    "s": 54.84,
+    "e": 55.14
+   },
+   {
+    "w": "can",
+    "s": 55.14,
+    "e": 55.14
+   },
+   {
+    "w": "review",
+    "s": 55.14,
+    "e": 55.14
+   },
+   {
+    "w": "unclear",
+    "s": 55.14,
+    "e": 55.44
+   },
+   {
+    "w": "payments.",
+    "s": 55.44,
+    "e": 55.9
+   }
+  ]
+ },
+ {
+  "start": 56.72,
+  "end": 63.3,
+  "text": "Developer friendly APIs, webhooks, merchant dashboard, everything connected in one workflow.",
+  "words": [
+   {
+    "w": "Developer",
+    "s": 56.72,
+    "e": 57.44
+   },
+   {
+    "w": "friendly",
+    "s": 57.44,
+    "e": 58.02
+   },
+   {
+    "w": "APIs,",
+    "s": 58.02,
+    "e": 58.68
+   },
+   {
+    "w": "webhooks,",
+    "s": 59.06,
+    "e": 59.92
+   },
+   {
+    "w": "merchant",
+    "s": 60.04,
+    "e": 60.36
+   },
+   {
+    "w": "dashboard,",
+    "s": 60.36,
+    "e": 60.92
+   },
+   {
+    "w": "everything",
+    "s": 61.32,
+    "e": 61.66
+   },
+   {
+    "w": "connected",
+    "s": 61.66,
+    "e": 62.2
+   },
+   {
+    "w": "in",
+    "s": 62.2,
+    "e": 62.54
+   },
+   {
+    "w": "one",
+    "s": 62.54,
+    "e": 62.84
+   },
+   {
+    "w": "workflow.",
+    "s": 62.84,
+    "e": 63.3
+   }
+  ]
+ },
+ {
+  "start": 63.7,
+  "end": 67.92,
+  "text": "Less manual checking, smarter payment tracking, more time for your business.",
+  "words": [
+   {
+    "w": "Less",
+    "s": 63.7,
+    "e": 63.88
+   },
+   {
+    "w": "manual",
+    "s": 63.88,
+    "e": 64.24
+   },
+   {
+    "w": "checking,",
+    "s": 64.24,
+    "e": 64.6
+   },
+   {
+    "w": "smarter",
+    "s": 64.98,
+    "e": 65.34
+   },
+   {
+    "w": "payment",
+    "s": 65.34,
+    "e": 65.66
+   },
+   {
+    "w": "tracking,",
+    "s": 65.66,
+    "e": 66.1
+   },
+   {
+    "w": "more",
+    "s": 66.52,
+    "e": 66.7
+   },
+   {
+    "w": "time",
+    "s": 66.7,
+    "e": 67.02
+   },
+   {
+    "w": "for",
+    "s": 67.02,
+    "e": 67.28
+   },
+   {
+    "w": "your",
+    "s": 67.28,
+    "e": 67.5
+   },
+   {
+    "w": "business.",
+    "s": 67.5,
+    "e": 67.92
+   }
+  ]
+ },
+ {
+  "start": 68.46,
+  "end": 74.08,
+  "text": "PayXR, your UPI, your business, smarter automation, powered by CodeXR agency.",
+  "words": [
+   {
+    "w": "PayXR,",
+    "s": 68.46,
+    "e": 68.98
+   },
+   {
+    "w": "your",
+    "s": 69.24,
+    "e": 69.42
+   },
+   {
+    "w": "UPI,",
+    "s": 69.42,
+    "e": 69.98
+   },
+   {
+    "w": "your",
+    "s": 70.34,
+    "e": 70.44
+   },
+   {
+    "w": "business,",
+    "s": 70.44,
+    "e": 70.78
+   },
+   {
+    "w": "smarter",
+    "s": 71.2,
+    "e": 71.58
+   },
+   {
+    "w": "automation,",
+    "s": 71.58,
+    "e": 72.22
+   },
+   {
+    "w": "powered",
+    "s": 72.52,
+    "e": 72.82
+   },
+   {
+    "w": "by",
+    "s": 72.82,
+    "e": 73.08
+   },
+   {
+    "w": "CodeXR",
+    "s": 73.08,
+    "e": 73.72
+   },
+   {
+    "w": "agency.",
+    "s": 73.72,
+    "e": 74.08
+   }
+  ]
+ },
+ {
+  "start": 74.56,
+  "end": 76.18,
+  "text": "And this is just the beginning.",
+  "words": [
+   {
+    "w": "And",
+    "s": 74.56,
+    "e": 74.7
+   },
+   {
+    "w": "this",
+    "s": 74.7,
+    "e": 75.04
+   },
+   {
+    "w": "is",
+    "s": 75.04,
+    "e": 75.44
+   },
+   {
+    "w": "just",
+    "s": 75.44,
+    "e": 75.7
+   },
+   {
+    "w": "the",
+    "s": 75.7,
+    "e": 75.9
+   },
+   {
+    "w": "beginning.",
+    "s": 75.9,
+    "e": 76.18
+   }
+  ]
+ },
+ {
+  "start": 76.54,
+  "end": 78.04,
+  "text": "PayXR is coming soon.",
+  "words": [
+   {
+    "w": "PayXR",
+    "s": 76.54,
+    "e": 77.14
+   },
+   {
+    "w": "is",
+    "s": 77.14,
+    "e": 77.34
+   },
+   {
+    "w": "coming",
+    "s": 77.34,
+    "e": 77.62
+   },
+   {
+    "w": "soon.",
+    "s": 77.62,
+    "e": 78.04
+   }
+  ]
+ },
+ {
+  "start": 78.38,
+  "end": 82.14,
+  "text": "Official launch updates kosm at payxr.innifollowervindy.",
+  "words": [
+   {
+    "w": "Official",
+    "s": 78.38,
+    "e": 78.72
+   },
+   {
+    "w": "launch",
+    "s": 78.72,
+    "e": 79.06
+   },
+   {
+    "w": "updates",
+    "s": 79.06,
+    "e": 79.44
+   },
+   {
+    "w": "kosm",
+    "s": 79.44,
+    "e": 79.92
+   },
+   {
+    "w": "at",
+    "s": 79.92,
+    "e": 80.14
+   },
+   {
+    "w": "payxr",
+    "s": 80.14,
+    "e": 80.78
+   },
+   {
+    "w": ".innifollowervindy.",
+    "s": 80.78,
+    "e": 82.14
+   }
+  ]
+ },
+ {
+  "start": 82.2,
+  "end": 84.12,
+  "text": "Post notifications on Cheskondi.",
+  "words": [
+   {
+    "w": "Post",
+    "s": 82.2,
+    "e": 82.46
+   },
+   {
+    "w": "notifications",
+    "s": 82.46,
+    "e": 83.02
+   },
+   {
+    "w": "on",
+    "s": 83.02,
+    "e": 83.5
+   },
+   {
+    "w": "Cheskondi.",
+    "s": 83.5,
+    "e": 84.12
+   }
+  ]
+ },
+ {
+  "start": 84.12,
+  "end": 86.16,
+  "text": "Stay tuned, be the first to know.",
+  "words": [
+   {
+    "w": "Stay",
+    "s": 84.12,
+    "e": 84.54
+   },
+   {
+    "w": "tuned,",
+    "s": 84.54,
+    "e": 84.9
+   },
+   {
+    "w": "be",
+    "s": 85.14,
+    "e": 85.32
+   },
+   {
+    "w": "the",
+    "s": 85.32,
+    "e": 85.44
+   },
+   {
+    "w": "first",
+    "s": 85.44,
+    "e": 85.72
+   },
+   {
+    "w": "to",
+    "s": 85.72,
+    "e": 86.04
+   },
+   {
+    "w": "know.",
+    "s": 86.04,
+    "e": 86.16
+   }
+  ]
+ }
+]

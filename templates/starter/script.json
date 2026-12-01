@@ -1,0 +1,9 @@
+{
+ "light": [],
+ "lines": [
+  [0.30, 2.20, ["This is your *headline*."]],
+  [3.30, 6.00, ["Show the *real product*", "screens here."]],
+  [6.60, 9.10, ["Three *reasons*", "it matters."]],
+  [9.80, 11.80, ["Follow *@yourhandle*"]]
+ ]
+}

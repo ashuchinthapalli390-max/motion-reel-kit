@@ -1,0 +1,131 @@
+<style>
+.shot{position:absolute;width:380px;height:760px;border-radius:44px;background:#fff;color:#111;overflow:hidden;filter:grayscale(1) contrast(1.08);
+  box-shadow:0 2px 0 #fff inset,0 40px 70px rgba(0,0,0,.35),0 0 0 10px #111}
+.shot .sb{display:flex;justify-content:space-between;padding:22px 30px 0;font:600 20px Inter}
+.shot .ck{width:120px;height:120px;border-radius:50%;background:#1f9d55;margin:70px auto 26px;display:grid;place-items:center}
+.shot .amt{text-align:center;font:800 64px Inter;letter-spacing:-.02em}
+.shot .to{text-align:center;font:500 22px Inter;color:#555;margin-top:8px}
+.shot .rows{margin:44px 30px 0;border-top:1px solid #ddd;padding-top:22px;font:500 19px Inter;color:#444;line-height:1.9}
+.shot .rows b{float:right;color:#111;font-weight:700}
+.shot .btn{position:absolute;left:30px;right:30px;bottom:34px;height:74px;border-radius:40px;background:#111;color:#fff;display:grid;place-items:center;font:700 24px Inter}
+.toast{position:absolute;width:860px;height:150px;border-radius:34px;display:flex;align-items:center;gap:26px;padding:0 34px;
+  background:linear-gradient(180deg,rgba(38,38,38,.97),rgba(22,22,22,.97));border:1px solid rgba(255,255,255,.1);box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.toast .ic{width:86px;height:86px;border-radius:24px;background:var(--red);display:grid;place-items:center;flex:none}
+.toast .t1{font:700 32px Inter;color:var(--paper)} .toast .t2{font:500 25px Inter;color:#a9a39c;margin-top:4px}
+.toast .tm{margin-left:auto;font:500 22px "JetBrains Mono";color:#8c8781;align-self:flex-start;margin-top:36px}
+.stamp{position:absolute;font:700 17px "JetBrains Mono";letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border:2px solid currentColor}
+.chk{font:500 27px "JetBrains Mono";color:#9a958f;letter-spacing:.02em;display:flex;justify-content:space-between;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.chk em{font-style:normal;color:var(--red);font-weight:700;letter-spacing:.1em}
+.gw{position:absolute;left:62px;width:700px;height:96px;border-radius:22px;background:#161616;border:1.5px solid rgba(242,239,234,.14);display:flex;align-items:center;gap:22px;padding:0 28px}
+.gw b{width:44px;height:44px;border-radius:12px;border:2px solid rgba(242,239,234,.4);display:block}
+.gw span{font:700 26px "JetBrains Mono";letter-spacing:.12em;color:var(--paper)}
+.gw em{margin-left:auto;font:500 18px "JetBrains Mono";letter-spacing:.12em;color:var(--red);font-style:normal}
+</style>
+
+<!-- ============ S1 ONLINE / ORDERS ============ -->
+<section class="frame" id="s1">
+ <div class="cam bg-dark dotgrid" id="s1cam">
+  <div class="glow-red" id="s1glow" style="left:-200px;top:300px;width:1500px;height:1100px;opacity:.7"></div>
+  <div class="abs z2 wide paper" id="s1l1" style="left:66px;top:330px;font-size:112px">Your</div>
+  <div class="abs z2 wide paper" id="s1l2" style="left:66px;top:424px;font-size:112px">Business</div>
+  <div class="abs z3 serif red" id="s1is" style="left:800px;top:430px;font-size:170px">is</div>
+  <div class="abs z2 wide red" id="s1trail" style="left:58px;top:640px;font-size:196px;opacity:0">Online</div>
+  <div class="abs z3 wide paper" id="s1online" style="left:58px;top:640px;font-size:196px">Online<span class="dot" id="s1dot"></span></div>
+  <div class="streak" id="s1streak" style="left:-60px;width:1200px;top:832px"></div>
+  <div class="flare" id="s1flare" style="left:527px;top:820px"></div>
+  <div class="abs z3 mono" id="s1url" style="left:70px;top:900px;font-size:19px;opacity:.7">yourstore.in &nbsp;—&nbsp; customers ready</div>
+  <div class="abs z3 mono" id="s1live" style="right:70px;top:900px;font-size:19px;color:var(--red)">● live</div>
+  <div class="abs z1 cond outline" id="s1orders" style="left:40px;top:1080px;font-size:360px;opacity:.13;-webkit-text-stroke-width:2px">Orders</div>
+  <div class="abs z3 mono" id="s1olabel" style="left:110px;top:1140px;font-size:20px;opacity:.75">● Orders are also coming</div>
+  <div class="toast z4" id="s1t1" style="left:110px;top:1200px"><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div><div><div class="t1">New order #PX-1041</div><div class="t2">Oversized Tee · ₹899</div></div><div class="tm">2m</div></div>
+  <div class="toast z5" id="s1t2" style="left:110px;top:1372px"><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div><div><div class="t1">New order #PX-1042</div><div class="t2">Cargo Pants · ₹1,499</div></div><div class="tm">now</div></div>
+  <div class="toast z5" id="s1t3" style="left:110px;top:1544px"><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div><div><div class="t1">New order #PX-1043</div><div class="t2">Hoodie · ₹2,350</div></div><div class="tm">now</div></div>
+ </div>
+ <div class="vig"></div>
+ <div class="hud"><span class="tl">PayXa — SC.01</span><span class="tr"></span><span class="bl">A CodeXa production</span><span class="br">Vol.001 / 2026</span></div>
+</section>
+
+<!-- ============ S2 CHECKING SCREENSHOTS ============ -->
+<section class="frame light" id="s2">
+ <div class="cam bg-paper" id="s2cam">
+  <div class="abs z2" id="s2rule1" style="left:60px;right:60px;top:170px;border-top:3px solid #111;border-bottom:1px solid #111;height:14px;transform-origin:left"></div>
+  <div class="abs z2 mono ink" id="s2m1" style="left:60px;top:200px;font-size:18px">Issue 01 — the manual way</div>
+  <div class="abs z2 mono ink" id="s2m2" style="right:60px;top:200px;font-size:18px">Payments / Daily</div>
+  <div class="abs z2 wide-n ink" id="s2but" style="left:58px;top:262px;font-size:92px">But are you</div>
+  <div class="abs z2 cond ink" id="s2check" style="left:52px;top:350px;font-size:262px">Checking</div>
+  <div class="abs z2" id="s2rule2" style="left:60px;right:60px;top:600px;border-top:1px solid #111;transform-origin:left"></div>
+  <div class="shot z3" id="s2sh1" style="left:-40px;top:700px;transform:rotate(-9deg)"><div class="sb"><span>10:39</span><span>▮▮▮ 5G</span></div><div class="ck"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></div><div class="amt">₹899</div><div class="to">Paid to Your Store</div><div class="rows">UPI Ref<b>3318 ••• 902</b><br>Date<b>23 Nov, 10:39</b></div><div class="btn">Done</div></div>
+  <div class="shot z4" id="s2sh2" style="left:630px;top:660px;transform:rotate(7deg)"><div class="sb"><span>10:41</span><span>▮▮▮ 4G</span></div><div class="ck"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></div><div class="amt">₹2,350</div><div class="to">Paid to Your Store</div><div class="rows">UPI Ref<b>5120 ••• 447</b><br>Date<b>23 Nov, 10:41</b></div><div class="btn">Done</div></div>
+  <div class="shot z5" id="s2sh3" style="left:350px;top:720px;transform:rotate(-2deg)"><div class="sb"><span>10:42</span><span>▮▮▮ 5G</span></div><div class="ck"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></div><div class="amt">₹1,499</div><div class="to">Paid to Your Store</div><div class="rows">UPI Ref<b>4821 ••• 213</b><br>Date<b>23 Nov, 10:42</b></div><div class="btn">Done</div></div>
+  <div class="abs z6" id="s2loupe" style="left:500px;top:1110px;width:370px;height:370px">
+   <div style="position:absolute;left:0;top:0;width:250px;height:250px;border-radius:50%;border:7px solid var(--red);box-shadow:0 0 0 2px #fff inset,0 20px 50px rgba(0,0,0,.35);background:rgba(255,255,255,.08)"></div>
+   <div style="position:absolute;left:215px;top:220px;width:120px;height:26px;background:var(--red);border-radius:12px;transform:rotate(45deg);transform-origin:left center"></div>
+  </div>
+  <div class="abs" id="s2bar" style="left:-40px;width:1160px;top:1040px;transform:rotate(-4deg);background:var(--red);padding:20px 0 16px;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,.25);z-index:7">
+   <span class="wide paper" id="s2bartxt" style="font-size:68px;display:inline-block">Confirm payment?</span></div>
+  <div class="abs cond ink" id="s2shots" style="left:52px;top:1470px;font-size:184px;z-index:8">Screenshots<span class="red">?</span></div>
+  <div class="abs mono ink" id="s2note" style="left:60px;top:1700px;font-size:16px;line-height:1.6;opacity:.7;z-index:8">Zoom. Read the ref no.<br>Match the amount. Repeat.</div>
+  <div class="halftone"></div>
+ </div>
+ <div class="vig soft"></div>
+ <div class="hud"><span class="tl">PayXa — SC.02</span><span class="tr"></span><span class="bl"></span><span class="br">Proof? / 2026</span></div>
+</section>
+
+<!-- ============ S3 GATEWAYS / KYC STACK ============ -->
+<section class="frame" id="s3">
+ <div class="cam bg-black" id="s3cam">
+  <div class="abs z1" id="s3col" style="left:790px;top:0;width:290px;height:1920px;background:linear-gradient(180deg,#ff2a3c,#ED172B 40%,#b30c1d)"></div>
+  <div class="abs z2 mono ink" id="s3vert" style="left:1010px;top:240px;transform:rotate(90deg);transform-origin:left top;font-size:18px;white-space:nowrap;font-weight:700">Onboarding — payment gateways — ✕✕</div>
+  <svg class="abs z2" id="s3globe" style="left:905px;top:1520px" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#080808" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg>
+  <div class="abs z2 mono ink" id="s3vol" style="left:830px;top:1610px;font-size:18px;font-weight:700;line-height:1.5">Vol.<br>001</div>
+  <div class="abs z3 mono paper" id="s3m" style="left:62px;top:200px;opacity:.7">For online payments —</div>
+  <div class="mask z3" style="left:58px;top:240px;width:740px;height:84px"><div class="wide-n paper" id="s3h1" style="font-size:86px">Payment</div></div>
+  <div class="mask z3" style="left:58px;top:312px;width:740px;height:90px"><div class="wide-n paper" id="s3h2" style="font-size:86px">gateways<span class="red">.</span></div></div>
+  <div class="gw z4" id="s3g1" style="top:520px"><b></b><span>Gateway 01</span><em>Sign-up</em></div>
+  <div class="gw z4" id="s3g2" style="top:636px"><b></b><span>Gateway 02</span><em>Sign-up</em></div>
+  <div class="gw z4" id="s3g3" style="top:752px"><b></b><span>Gateway 03</span><em>Sign-up</em></div>
+  <div class="gw z4" id="s3g4" style="top:868px"><b></b><span>Gateway 04</span><em>Sign-up</em></div>
+  <div class="abs z4 wide-n paper" id="s3but" style="left:62px;top:700px;font-size:96px;line-height:.95">But first<span class="red">—</span></div>
+  <div class="abs z3 cond paper" id="s3kyc" style="left:52px;top:470px;font-size:330px;transform-origin:20% 60%">KYC.</div>
+  <svg class="abs z4" style="left:20px;top:470px" width="640" height="330" viewBox="0 0 640 330" fill="none"><path id="s3scrib" d="M40 190 C 30 60, 560 20, 610 150 C 650 260, 200 330, 70 250 C 10 210, 60 120, 180 90" stroke="#ED172B" stroke-width="7" stroke-linecap="round"/></svg>
+  <div class="stamp z5 red" id="s3st1" style="left:560px;top:520px;rotate:-4deg">Pending</div>
+  <div class="abs z3 cond red" id="s3appr" style="left:52px;top:830px;font-size:172px">Approvals.</div>
+  <div class="stamp z5 paper" id="s3st2" style="left:560px;top:800px">In review</div>
+  <div class="abs z3 cond paper" id="s3chg" style="left:52px;top:1010px;font-size:262px">Charges.</div>
+  <div class="stamp z5 ink" id="s3st3" style="left:830px;top:1060px;background:var(--paper);border-color:var(--paper)">Fee / txn</div>
+  <div class="abs z3 cond outline" id="s3int" style="left:52px;top:1250px;font-size:198px">Integration</div>
+  <div class="abs z4" id="s3strike" style="left:40px;width:1000px;top:1350px;height:10px;background:var(--red);transform:rotate(-3deg);transform-origin:left"></div>
+  <div class="stamp z5 red" id="s3st4" style="left:560px;top:1440px">Dev effort</div>
+  <div class="abs z3 mono paper" id="s3note" style="left:62px;top:1560px;font-size:16px;line-height:1.7;opacity:.6">Docs. Approvals. Fees.<br>Code. Then — wait.</div>
+  <div class="abs z3" id="s3bar" style="left:62px;top:1660px;width:200px;height:56px;background:repeating-linear-gradient(90deg,var(--paper) 0 3px,transparent 3px 6px,var(--paper) 6px 7px,transparent 7px 11px);opacity:.6"></div>
+ </div>
+ <div class="vig"></div>
+ <div class="hud"><span class="tl">PayXa — SC.03</span><span class="tr" style="right:330px"></span><span class="bl">The old way</span><span class="br" style="color:#080808">Est. 2026</span></div>
+</section>
+
+<!-- ============ S4 SETUP ETA ============ -->
+<section class="frame" id="s4">
+ <div class="cam bg-mono linegrid" id="s4cam">
+  <div class="abs z3 mono paper" id="s4m" style="left:66px;top:300px;opacity:.7">It will take a long time to set up</div>
+  <div class="abs z2 wide paper" id="s4g1" style="left:58px;top:250px;font-size:198px;opacity:.07">Setup.</div>
+  <div class="abs z3 wide" id="s4setup" style="left:58px;top:360px;font-size:198px;color:transparent;background:repeating-conic-gradient(#ecebe8 0 25%,#8d8d8d 0 50%) 0 0/36px 36px;-webkit-background-clip:text;background-clip:text">Setup.</div>
+  <div class="abs z2 wide paper" id="s4g2" style="left:58px;top:470px;font-size:198px;opacity:.12;filter:blur(8px)">Setup.</div>
+  <div class="abs z4" id="s4cur" style="left:58px;top:330px;width:5px;height:240px;background:var(--paper)"></div>
+  <div class="abs z3 mono paper" style="left:66px;top:660px;font-size:24px">Onboarding<span style="opacity:.5">…</span></div>
+  <div class="abs z3 mono paper" id="s4pct" style="right:66px;top:660px;font-size:24px;font-weight:700">0%</div>
+  <div class="abs z3" style="left:66px;right:66px;top:704px;height:16px;border:2px solid rgba(242,239,234,.5)"><div id="s4fill" style="width:0%;height:100%;background:var(--red);box-shadow:0 0 18px var(--red)"></div></div>
+  <div class="abs z3 mono paper" style="left:66px;top:790px;font-size:22px;opacity:.6">ETA</div>
+  <svg class="abs z3" id="s4hg" style="left:60px;top:840px;transform-origin:45px 75px" width="90" height="150" viewBox="0 0 60 100" fill="none" stroke="#F2EFEA" stroke-width="4"><path d="M8 4h44M8 96h44M12 4c0 30 36 30 36 46S12 66 12 96M48 4c0 30-36 30-36 46s36 16 36 46"/><path d="M22 88h16l-8-14z" fill="#ED172B" stroke="none"/></svg>
+  <div class="abs z3" id="s4eta" style="left:180px;top:830px;font:700 150px 'JetBrains Mono';letter-spacing:-.04em;color:var(--paper)">07:23:59</div>
+  <div class="abs z3" style="left:66px;right:66px;top:1060px">
+   <div class="chk" id="s4c1"><span>[ ] KYC documents</span><em>Pending</em></div>
+   <div class="chk" id="s4c2"><span>[ ] Business verification</span><em>In review</em></div>
+   <div class="chk" id="s4c3"><span>[ ] Gateway approval</span><em>Waiting</em></div>
+   <div class="chk" id="s4c4"><span>[ ] Integration</span><em>Not started</em></div>
+  </div>
+  <div class="abs z3 cond paper" id="s4still" style="left:52px;top:1390px;font-size:230px">Still</div>
+  <div class="abs z3 cond outline" id="s4wait" style="left:52px;top:1580px;font-size:230px;-webkit-text-stroke-width:2px">Waiting.</div>
+ </div>
+ <div class="vig"></div>
+ <div class="hud"><span class="tl">PayXa — SC.04</span><span class="tr"></span><span class="bl">Rendering patience</span><span class="br">Vol.001 / 2026</span></div>
+</section>

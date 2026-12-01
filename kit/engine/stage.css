@@ -1,0 +1,16 @@
+/* Stage sized from config.json (--W / --H set by loader.js) */
+:root{--W:1080px;--H:1920px}
+html,body{margin:0;padding:0;background:#000;width:var(--W);height:var(--H);overflow:hidden;display:block}
+#stage{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:#080808;container-type:size}
+#stage .frame{position:absolute;left:0;top:0;display:none;background:transparent;width:var(--W);height:var(--H)}
+.cam{position:absolute;inset:0;overflow:hidden;transform-origin:50% 50%}
+.frame::after{background-position:var(--gx,0) var(--gy,0)}
+.fx{position:absolute;inset:0;pointer-events:none;z-index:200;opacity:0;visibility:hidden}
+#fxFlash{background:#fff;mix-blend-mode:screen}
+#fxBlack{background:#080808}
+#fxRed{background:var(--red,#ED172B)}
+.mask{position:absolute;overflow:hidden}
+.mask>*{position:relative}
+/* 16:9 caption zone (9:16 default lives in components.css) */
+.fmt-16x9 #caps{left:160px;right:160px;top:calc(var(--H) - 250px);height:170px}
+.fmt-16x9 #caps .line{font-size:46px;max-width:1500px}

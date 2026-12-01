@@ -1,0 +1,7 @@
+node_modules/
+**/renders/
+**/audio/*.wav
+**/_analysis/
+__pycache__/
+*.pyc
+.env*

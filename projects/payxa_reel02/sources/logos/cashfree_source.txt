@@ -1,0 +1,2 @@
+Captured from https://www.cashfree.com/ (official site header) on 2026-11-25T01:59:17.003Z
+box {"x":80,"y":23.234375,"w":148.796875,"h":25.53125}

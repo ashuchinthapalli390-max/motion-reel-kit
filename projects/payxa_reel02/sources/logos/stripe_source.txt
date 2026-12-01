@@ -1,0 +1,2 @@
+Captured from https://stripe.com/ (official site header) on 2026-11-25T01:59:42.146Z
+box {"x":105,"y":61.5,"w":60,"h":25}
